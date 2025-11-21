@@ -1,0 +1,5 @@
+SQLALCHEMY_DATABASE_URI = (
+    "mssql+pyodbc://<USERNAME>:<PASSWORD>@<SERVER>/<DATABASE>?driver=ODBC+Driver+17+for+SQL+Server"
+)
+SQLALCHEMY_TRACK_MODIFICATIONS = False
+SECRET_KEY = "your-secret-key"

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pyodbc
+Flask
+Flask-SQLAlchemy
+pyodbc
+sqlalchemy
+werkzeug
+PyJWT
